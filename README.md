@@ -142,50 +142,38 @@ Key parameters in `inference.py`:
 ## Requirements
 
 See `requirements.txt` for the complete list of dependencies. Key packages include:
-# -----------------------------
-# Core ML / NLP Libraries
-# -----------------------------
+
+
 transformers==4.40.1
 datasets==2.19.1
 tokenizers==0.19.1
 seqeval==1.2.2
 
-# -----------------------------
-# PyTorch (CPU version - stable)
-# -----------------------------
+# PyTorch (CPU)
 torch==2.2.0
 torchaudio==2.2.0
 torchvision==0.17.0
 
-# -----------------------------
-# Classical ML for Baseline Model
-# -----------------------------
+# Baseline ML
 scikit-learn==1.4.2
 
-# -----------------------------
 # Data Processing
-# -----------------------------
 pandas==2.2.2
 numpy==1.26.4
 pyarrow==15.0.0
 
-# -----------------------------
-# Utility Libraries
-# -----------------------------
+# Utilities
 tqdm==4.66.2
 requests==2.31.0
 fsspec==2023.10.0
 aiohttp==3.9.3
 
-# -----------------------------
-# Fix protobuf issues (important)
-# -----------------------------
+# Compatibility fixes
 protobuf==3.20.3
 
-# -----------------------------
-# Trainer dependency
-# -----------------------------
+# Required for HuggingFace Trainer
 accelerate==0.30.1
+
 
 
 ## Notes
